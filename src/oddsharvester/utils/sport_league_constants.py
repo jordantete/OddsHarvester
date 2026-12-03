@@ -6,6 +6,7 @@ SPORTS_LEAGUES_URLS_MAPPING = {
         "africa-cup-of-nations": "https://www.oddsportal.com/football/africa/africa-cup-of-nations/",
         "azerbaijan-premier-league": "https://www.oddsportal.com/football/azerbaijan/premier-league/",
         "bolivia-division-profesional": "https://www.oddsportal.com/football/bolivia/division-profesional/",
+        "canada-championship": "https://www.oddsportal.com/football/canada/championship/",
         "canada-premier-league": "https://www.oddsportal.com/football/canada/canadian-premier-league/",
         "faroe-islands-premier-league": "https://www.oddsportal.com/football/faroe-islands/premier-league/",
         "france-ligue-1": "https://www.oddsportal.com/football/france/ligue-1",
@@ -134,6 +135,7 @@ SPORTS_LEAGUES_URLS_MAPPING = {
         "mexico-liga-de-expansion": "https://www.oddsportal.com/football/mexico/liga-de-expansion-mx",
         "concacaf-champions-cup": "https://www.oddsportal.com/football/north-central-america/concacaf-champions-cup",
         "afc-champions-league": "https://www.oddsportal.com/football/asia/afc-champions-league",
+        "afc-champions-league-2": "https://www.oddsportal.com/football/asia/afc-champions-league-2/",
         "uefa-nations-league": "https://www.oddsportal.com/football/europe/uefa-nations-league",
         "tunisia-ligue-professionnelle-1": "https://www.oddsportal.com/football/tunisia/ligue-professionnelle-1",
         "norway-eliteserien": "https://www.oddsportal.com/football/norway/eliteserien",
@@ -145,6 +147,7 @@ SPORTS_LEAGUES_URLS_MAPPING = {
         "kazakhstan-premier-league": "https://www.oddsportal.com/football/kazakhstan/premier-league/",
         "slovenia-prva-liga": "https://www.oddsportal.com/football/slovenia/prva-liga/",
         "venezuela-primera-division": "https://www.oddsportal.com/football/venezuela/liga-futve/",
+        "taiwan-premier-league": "https://www.oddsportal.com/football/taiwan/premier-league/",
     },
     Sport.TENNIS: {
         "atp-acapulco": "https://www.oddsportal.com/tennis/mexico/atp-acapulco",
